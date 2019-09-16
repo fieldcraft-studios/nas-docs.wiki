@@ -24,17 +24,17 @@ Other security info is in the `ownCloud & ResourceSpace details` file.
 * [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) from the terminal onto the NAS box
 * Use the QNAP web interface, particularly `Network & Virtual Switch` and `Container Station`
 
-## Location of files
+## Location of files
 
 The web apps and volumes are all stored in `/share/CACHEDEV2_DATA/Apps/`, which is regularly backed up.
 
-Docker configuration:
+### Docker configuration
 
 * `cloud.fieldcraftstudios.com/`
 * `media.fieldcraftstudios.com/`
 * `nginx-proxy`
 
-Persistent volumes:
+### Persistent volumes
 
 * `owncloud/`
 * `resourcespace/`
