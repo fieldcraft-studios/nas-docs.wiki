@@ -7,7 +7,7 @@ Two branded web apps are custom installed with [Docker](https://www.resourcespac
 
 A [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) [nginx](https://www.nginx.com) webserver has also been installed to point the sub-domains to the correct port numbers. The port numbers have been manually opened on the BT router, which has to be accessed on the local network via [TeamViewer](https://www.teamviewer.com).
 
-## Security
+## Security
 
 Passwords are stored in `.env` files on the Fieldcraft Studios [QNAP Slack channel](https://app.slack.com/client/T4T4E1160/CJCKF5PA6/details/info), called `.env ownCloud`, `.env ResourceSpace` and `.env nginx-proxy`. They are **not** stored on GitHub!
 
