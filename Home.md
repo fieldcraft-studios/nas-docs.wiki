@@ -19,7 +19,7 @@ Other security info is in the `ownCloud & ResourceSpace details` file.
 
 ## Access
 
-![Screenshot of Network & Virtual Switch control panel on QNAP web interface](qnap-nas-screenshot.jpg)
+![Screenshot of Network & Virtual Switch control panel on QNAP web interface](https://github.com/fieldcraft-studios/nas-docs/blob/master/qnap-nas-screenshot.jpg?raw=true)
 
 * [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) from the terminal onto the NAS box
 * Use the QNAP web interface, particularly `Network & Virtual Switch` and `Container Station`
