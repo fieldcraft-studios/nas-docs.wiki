@@ -9,11 +9,11 @@ A [reverse proxy](https://en.wikipedia.org/wiki/Reverse_proxy) [nginx](https://w
 
 ## Security
 
-Passwords are stored in `[.env](https://en.wikipedia.org/wiki/Environment_variable)` files on the Fieldcraft Studios [QNAP Slack channel](https://app.slack.com/client/T4T4E1160/CJCKF5PA6/details/info):
+Passwords are stored in [`.env`](https://en.wikipedia.org/wiki/Environment_variable) files on the Fieldcraft Studios [QNAP Slack channel](https://app.slack.com/client/T4T4E1160/CJCKF5PA6/details/info), they are **not** stored on GitHub!:
 
 * `.env ownCloud`
 * `.env ResourceSpace` 
-* `.env nginx-proxy`. They are **not** stored on GitHub!
+* `.env nginx-proxy`
 
 Other security info is in the `ownCloud & ResourceSpace details` file.
 
