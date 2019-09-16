@@ -1,5 +1,3 @@
-# NAS box documentation
-
 Two branded web apps are custom installed with [Docker](https://www.resourcespace.com) on the [QNAP <abbr title="Network Attached Storage">NAS</abbr>](https://www.qnap.com/en-uk/product/tvs-1282t3) box:
 
 * [ownCloud](https://owncloud.org) file hosting app [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
