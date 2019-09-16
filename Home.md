@@ -13,7 +13,7 @@ Passwords are stored in `.env` files on the Fieldcraft Studios [QNAP Slack chann
 
 ## Access
 
-![Screenshot of Network & Virtual Switch control panel on QNAP web interface](https://res.cloudinary.com/growdigital/image/upload/w_800,q70/v1568636126/qnap-190916.jpg)]
+![Screenshot of Network & Virtual Switch control panel on QNAP web interface](https://res.cloudinary.com/growdigital/image/upload/w_800,q_70/v1568636126/qnap-190916.jpg)
 
 * [`ssh`](https://en.wikipedia.org/wiki/Secure_Shell) from the terminal onto the NAS box
 * Use the QNAP web interface, particularly `Network & Virtual Switch` and `Container Station`
