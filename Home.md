@@ -1,5 +1,17 @@
 _NAS box documentation_
 
+## TL;DR
+
+* Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
+  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
+  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
+* Once NAS box restarted
+  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
+  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
+  * `/etc/init.d/Qthttpd.sh stop`
+
+## Summary
+
 Two branded web apps are custom installed with [Docker](https://www.resourcespace.com) on the [QNAP <abbr title="Network Attached Storage">NAS</abbr>](https://www.qnap.com/en-uk/product/tvs-1282t3) box:
 
 * [ownCloud](https://owncloud.org) file hosting app [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
