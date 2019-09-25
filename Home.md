@@ -8,10 +8,10 @@ _NAS box documentation_
 
 ## Maintenance
 
-* Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
+1. Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
   * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
   * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop`
-* Once NAS box restarted:
+2. Once NAS box restarted:
   * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
   * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
   * `/etc/init.d/Qthttpd.sh stop`
