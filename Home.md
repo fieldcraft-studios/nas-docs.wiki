@@ -3,8 +3,8 @@ _NAS box documentation_
 ## TL;DR
 
 * Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
-  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
-  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
+  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
+  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop`
 * Once NAS box restarted
   * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
   * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
