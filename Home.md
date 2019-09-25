@@ -2,6 +2,12 @@ _NAS box documentation_
 
 ## TL;DR
 
+1. `ssh username@ipaddress`
+2. `nas-stop`
+3. `nas-start`
+
+## Maintenance
+
 * Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
   * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
   * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop`
