@@ -1,20 +1,14 @@
 _NAS box documentation_
 
-## TL;DR
-
-1. `ssh username@ipaddress`
-2. `nas-stop`
-3. `nas-start`
-
 ## Maintenance
 
-1. Shut down the ownCloud and ResourceApps gracefully _before_ restarting the NAS box:
-  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
-  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop`
-2. Once NAS box restarted:
-  * `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start -d`
-  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start -d`
-  * `/etc/init.d/Qthttpd.sh stop`
+1. `ssh username@ipaddress`
+2. `nas-stop` - stops web apps
+3. `nas-start` - starts web apps (& stops `Qthttpd` service)
+
+**Known issue:** on start, the internal nginx network IP addresses may be changed, in which case web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed.
+
+The [aliases used above](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa) are created in `admin` user’s `~/.bash_aliases` file. 
 
 ## History
 
