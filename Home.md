@@ -5,6 +5,7 @@ _NAS box documentation_
 1. `ssh username@ipaddress`
 2. `nas-stop` - stops web apps
 3. `nas-start` - starts web apps (& stops `Qthttpd` service)
+4. `nginx-restart` - restarts web server container in case of config changes
 
 **Known issue:** on start, the internal nginx network IP addresses may be changed, in which case web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed.
 
