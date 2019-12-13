@@ -18,7 +18,7 @@ _NAS box documentation_
 
 It would be nice to create [bash aliases](https://www.digitalocean.com/community/tutorials/an-introduction-to-useful-bash-aliases-and-functions) to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
 
-### Known issue
+### Known issues
 
 * On start, the internal nginx network IP addresses may be changed, in which case web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed.
 * Also, the reallocation of the internal IP addresses may lead to a `failed to create endpoint` error when restarting the NAS box. In this case, run `$ docker network remove nginx-proxy` & `$ docker network create nginx-proxy` to reset the nginx-proxy network.
