@@ -3,7 +3,7 @@ _NAS box documentation_
 ## Maintenance
 
 1. Login  
-  * `ssh username@ipaddress`
+    * `ssh username@ipaddress`
 2. Stop web apps  
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
     2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
