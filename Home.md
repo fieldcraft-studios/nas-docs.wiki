@@ -9,7 +9,7 @@ _NAS box documentation_
   * `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
   * `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
 3. Start web apps (& stop `Qthttpd` service)  
-  * `/etc/init.d/Qthttpd.sh stop
+  * `/etc/init.d/Qthttpd.sh stop`
   * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
   * `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
   * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start` 
