@@ -3,13 +3,21 @@ _NAS box documentation_
 ## Maintenance
 
 1. `ssh username@ipaddress`
-2. `nas-stop` - stops web apps
-3. `nas-start` - starts web apps (& stops `Qthttpd` service)
-4. `nginx-restart` - restarts web server container
+2. Stop web apps
+```
+cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/
+``
+3. Start web apps (& stop `Qthttpd` service)
+```
+/etc/init.d/Qthttpd.sh stop && cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/
+```
+4. Restart web server container
+```
+cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart && cd /share/CACHEDEV2_DATA/Apps/
+```
+It would be nice to create [bash aliases]() to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
 
 **Known issue:** on start, the internal nginx network IP addresses may be changed, in which case web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed.
-
-The [aliases used above](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa) are created in `admin` user’s `~/.bash_aliases` file. 
 
 ## History
 
