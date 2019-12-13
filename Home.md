@@ -4,11 +4,16 @@ _NAS box documentation_
 
 1. `ssh username@ipaddress`
 2. Stop web apps  
-`cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop && cd /share/CACHEDEV2_DATA/Apps/`
+  * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
+  * `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
+  * `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
 3. Start web apps (& stop `Qthttpd` service)  
-`/etc/init.d/Qthttpd.sh stop && cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start && cd /share/CACHEDEV2_DATA/Apps/`
+  * `/etc/init.d/Qthttpd.sh stop
+  * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
+  * `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
+  * `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start` 
 4. Restart web server container  
-`cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart && cd /share/CACHEDEV2_DATA/Apps/`
+  * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart`
 
 It would be nice to create [bash aliases]() to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
 
