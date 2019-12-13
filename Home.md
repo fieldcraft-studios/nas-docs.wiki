@@ -5,9 +5,9 @@ _NAS box documentation_
 1. Login  
   * `ssh username@ipaddress`
 2. Stop web apps  
-    1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
-    2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
-    3. `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
+  1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
+  2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
+  3. `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
 3. Start web apps (& stop `Qthttpd` service)  
     1. `/etc/init.d/Qthttpd.sh stop`
     2. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
