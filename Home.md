@@ -16,7 +16,7 @@ _NAS box documentation_
 4. Restart web server container  
     * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart`
 
-It would be nice to create [bash aliases]() to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
+It would be nice to create [bash aliases](https://www.digitalocean.com/community/tutorials/an-introduction-to-useful-bash-aliases-and-functions) to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
 
 **Known issue:** on start, the internal nginx network IP addresses may be changed, in which case web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed.
 
