@@ -12,7 +12,7 @@ _NAS box documentation_
     1. `/etc/init.d/Qthttpd.sh stop`
     2. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
     3. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
-    4. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start` 
+    4. `cd ../media.fieldcraftstudios.com/ && docker-compose start` 
 4. Restart web server container  
     * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart`
 
