@@ -16,8 +16,11 @@ _NAS box documentation_
     2. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
     3. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
     4. `cd ../media.fieldcraftstudios.com/ && docker-compose start` 
-4. Restart web server container  
-    * `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart`
+
+To restart web server container:
+```
+cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart
+```
 
 It would be nice to create [bash aliases](https://www.digitalocean.com/community/tutorials/an-introduction-to-useful-bash-aliases-and-functions) to simplify the [above commands](https://gist.github.com/growdigital/84409317c8747b842f0829169e69f9aa).
 
