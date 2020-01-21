@@ -1,7 +1,7 @@
 _NAS box documentation_
 
-* [ownCloud](https://owncloud.org) file hosting app [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
-* [ResourceSpace](https://www.resourcespace.com) media library [`media.fieldcraftstudios.com`](http://media.fieldcraftstudios.com)
+* File hosting [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
+* Media library [`media.fieldcraftstudios.com`](http://media.fieldcraftstudios.com)
 
 ## Maintenance
 
