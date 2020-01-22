@@ -15,7 +15,7 @@ On setup, the automatically generated config file `nginx-proxy/conf.d/default.co
 * line 64 - IP address changed to `172.29.4.4:8080;` (see QNAP Network & Virtual Switch for correct IP address)  
 * line 72 - for `proxy_pass` use container name & port rather than url, ie `http://cloudfieldcraftstudioscom_owncloud_1:8080`
 
-### ResourceSpace
+### ResourceSpace
 
 * line 87 - changed to server `172.29.4.6:80;` (see QNAP Network & Virtual Switch for correct IP address)  
 * line 95 - for `proxy_pass` use container name & port rather than url, ie `http://mediafieldcraftstudioscom_resourcespace_1:80`
