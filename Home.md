@@ -23,8 +23,8 @@ _NAS box documentation_
 On start, the internal nginx network IP addresses may be changed. If this happens, then:
 
 1. To see if the addresses have changed, use QNAP app ‘Network & Virtual Switch’
-2. Change web app IP addresses on **line 64** and **line 86** of `nginx-proxy/conf.d/default.conf` 
-3. Change ResourceSpace database on **line 11** of `resourcespace/volumes/include/config.php` 
+2. Change web app IP addresses on **line 64** and **line 86** of `/share/CACHEDEV2_DATA/Apps/nginx-proxy/conf.d/default.conf` 
+3. Change ResourceSpace database on **line 11** of `/share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
 4. May need to reset the nginx-proxy network by running `$ docker network remove nginx-proxy` & `$ docker network create nginx-proxy`.
 
 ## History
