@@ -3,7 +3,7 @@ _NAS box documentation_
 * OwnCloud file hosting [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
 * ResourceSpace media library [`media.fieldcraftstudios.com`](http://media.fieldcraftstudios.com)
 
-## Maintenance
+## On restart
 
 1. Login  
     * `ssh username@ipaddress`
