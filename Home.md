@@ -37,8 +37,8 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 1. Stop OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
-2. Update [version number](https://owncloud.org/download/#owncloud-server) in docker compose file<br>
-`nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/docker-compose.yml`
+2. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
+`nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/.env`
 3. Start OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
 
