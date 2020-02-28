@@ -18,11 +18,6 @@ _NAS box documentation_
     2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
     3. `cd ../media.fieldcraftstudios.com/ && docker-compose start` 
 
-To restart web server container:
-```
-cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose restart
-```
-
 ### Known issues
 
 On start, the internal nginx network IP addresses may be changed. If this happens, then:
