@@ -35,15 +35,17 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 ### OwnCloud
 
-1. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
+1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing 'maintenance' ⇒ false,` to `maintenance' ⇒ true,`<br>
+`nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
+2. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
 `nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/.env`
-2. Find & copy `owncloud/server` CONTAINER ID with command<br>
+3. Find & copy `owncloud/server` CONTAINER ID with command<br>
 `docker ps`
-3. Stop OwnCloud container<br>
+4. Stop OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
-4. Remove OwnCloud container<br>
+5. Remove OwnCloud container<br>
 `docker rm whatever-the-container-id-is`
-5. Create and start new OwnCloud container<br>
+6. Create and start new OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose up`
 
 ## History
