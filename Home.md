@@ -26,10 +26,10 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 1. To see if the addresses have changed, use QNAP app ‘Network & Virtual Switch’
 2. Change web app IP addresses in **nginx** config<br>
-`vim /share/CACHEDEV2_DATA/Apps/nginx-proxy/conf.d/default.conf` 
+`nano /share/CACHEDEV2_DATA/Apps/nginx-proxy/conf.d/default.conf` 
     * OwnCloud **line 64** 
     * ResourceSpace **line 86**
-3. Change **ResourceSpace** MySQL database on **line 11** of<br>`vim /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
+3. Change **ResourceSpace** MySQL database on **line 11** of<br>`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
 
 ## History
 
