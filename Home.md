@@ -15,7 +15,7 @@ _NAS box documentation_
     3. `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
 4. Re-create nginx network
     * `docker network remove nginx-proxy && docker network create nginx-proxy`
-4. Start web apps  
+5. Start web apps  
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
     2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
     3. `cd ../media.fieldcraftstudios.com/ && docker-compose start` 
