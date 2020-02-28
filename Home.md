@@ -3,7 +3,7 @@ _NAS box documentation_
 * OwnCloud file hosting [`cloud.fieldcraftstudios.com`](http://cloud.fieldcraftstudios.com)
 * ResourceSpace media library [`media.fieldcraftstudios.com`](http://media.fieldcraftstudios.com)
 
-## On restart
+## On NAS restart
 
 1. Login  
     * `ssh username@ipaddress`
@@ -30,6 +30,17 @@ On start, the internal nginx network IP addresses may be changed. If this happen
     * OwnCloud **line 64** 
     * ResourceSpace **line 86**
 3. Change **ResourceSpace** MySQL database on **line 11** of<br>`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
+
+## Upgrading
+
+### OwnCloud
+
+1. Stop OwnCloud container<br>
+`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
+2. Update [version number](https://owncloud.org/download/#owncloud-server) in docker compose file<br>
+`nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/docker-compose.yml`
+3. Start OwnCloud container<br>
+`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
 
 ## History
 
