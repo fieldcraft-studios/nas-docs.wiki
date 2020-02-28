@@ -23,7 +23,7 @@ _NAS box documentation_
 On start, the internal nginx network IP addresses may be changed. If this happens, then:
 
 1. To see if the addresses have changed, use QNAP app ‘Network & Virtual Switch’
-2. Change web app IP addresses in nginx config<br>
+2. Change web app IP addresses in **nginx** config<br>
 `vim /share/CACHEDEV2_DATA/Apps/nginx-proxy/conf.d/default.conf` 
     * OwnCloud **line 64** 
     * ResourceSpace **line 86**
