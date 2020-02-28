@@ -35,7 +35,7 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 ### OwnCloud
 
-1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false,` to `maintenance' ⇒ true,`<br>
+1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true`<br> by running:
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
 2. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
 `nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/.env`
