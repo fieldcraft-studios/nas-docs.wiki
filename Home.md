@@ -35,18 +35,19 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 ### OwnCloud
 
-1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true` by running:<br>
+1. Disable 3rd party apps [via the browser]() in `Settings > Admin > Apps`
+2. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true` by running:<br>
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
-2. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
+3. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
 `nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/.env`
-3. Find & copy `owncloud/server` CONTAINER ID with command<br>
+4. Find & copy `owncloud/server` CONTAINER ID with command<br>
 `docker ps`
-4. Stop OwnCloud container<br>
+5. Stop OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
-5. Remove OwnCloud container<br>
+6. Remove OwnCloud container<br>
 `docker rm whatever-the-container-id-is`
-6. Create and start new OwnCloud container<br>
-`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose up`
+7. Create and start new OwnCloud container<br>
+`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose up -d`
 
 ## History
 
