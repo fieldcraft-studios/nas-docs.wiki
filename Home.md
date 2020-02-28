@@ -28,7 +28,9 @@ It would be nice to create [bash aliases](https://www.digitalocean.com/community
 
 On start, the internal nginx network IP addresses may be changed. If this happens, then:
 
-* Web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` and ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` may need to be changed (refer to QNAP app ‘Network & Virtual Switch’ for IP addresses)
+* To see if the addresses have changed, use QNAP app ‘Network & Virtual Switch’
+* Change web app IP addresses on line 64 and line 86 of `nginx-proxy/conf.d/default.conf` 
+* Change ResourceSpace database on line 11 of `resourcespace/volumes/include/config.php` 
 * May need to reset the nginx-proxy network by running `$ docker network remove nginx-proxy` & `$ docker network create nginx-proxy`.
 
 ## History
