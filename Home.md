@@ -43,7 +43,7 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 4. Find & copy `owncloud/server` CONTAINER ID with command<br>
 `docker ps`
 5. Stop OwnCloud container<br>
-`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop`
+`cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose down`
 6. Remove OwnCloud container<br>
 `docker rm whatever-the-container-id-is`
 7. Create and start new OwnCloud container<br>
