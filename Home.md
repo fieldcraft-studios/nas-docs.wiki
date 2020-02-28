@@ -28,7 +28,8 @@ On start, the internal nginx network IP addresses may be changed. If this happen
     * OwnCloud **line 64** 
     * ResourceSpace **line 86**
 3. Change **ResourceSpace** MySQL database on **line 11** of<br>`vim /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
-4. May need to reset the nginx-proxy network by running `$ docker network remove nginx-proxy` & `$ docker network create nginx-proxy`.
+4. May need to reset the nginx-proxy network by running:
+    * `docker network remove nginx-proxy && docker network create nginx-proxy`
 
 ## History
 
