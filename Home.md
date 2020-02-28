@@ -13,6 +13,8 @@ _NAS box documentation_
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
     2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
     3. `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
+4. Re-create nginx network
+    * docker network remove nginx-proxy && docker network create nginx-proxy
 4. Start web apps  
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
     2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
@@ -28,8 +30,6 @@ On start, the internal nginx network IP addresses may be changed. If this happen
     * OwnCloud **line 64** 
     * ResourceSpace **line 86**
 3. Change **ResourceSpace** MySQL database on **line 11** of<br>`vim /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
-4. In case of `Error 500` when accessing web app, you will need to reset the nginx-proxy network by running:
-    * `docker network remove nginx-proxy && docker network create nginx-proxy`
 
 ## History
 
