@@ -35,21 +35,18 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 ### OwnCloud
 
-1. Disable `Fieldcraft's very ownCloud theme` [via the browser](http://cloud.fieldcraftstudios.com/settings/admin?sectionid=apps) in `Settings > Admin > Apps`
-2. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true` by running:<br>
+1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true` by running:<br>
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
-3. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
+2. Update [version number](https://owncloud.org/download/#owncloud-server) in environment variables file<br>
 `nano /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/.env`
-4. Find & copy `owncloud/server` CONTAINER ID with command<br>
+3. Find & copy `owncloud/server` CONTAINER ID with command<br>
 `docker ps`
-5. Take OwnCloud container down<br>
+4. Take OwnCloud container down<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose down`
-6. Create and start new OwnCloud container<br>
+5. Create and start new OwnCloud container<br>
 `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose up -d`
-7. Take OwnCloud out of [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode)<br>
+6. Take OwnCloud out of [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode)<br>
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
-8. Enable `Fieldcraft's very ownCloud theme` [via the browser](http://cloud.fieldcraftstudios.com/settings/admin?sectionid=apps) in `Settings > Admin > Apps`
-
 
 ## History
 
