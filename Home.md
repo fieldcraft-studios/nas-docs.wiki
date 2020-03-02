@@ -11,14 +11,14 @@ _NAS box documentation_
     * `/etc/init.d/Qthttpd.sh stop`
 3. Stop web apps  
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose stop`
-    2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose stop` 
-    3. `cd ../media.fieldcraftstudios.com/ && docker-compose stop`
+    2. `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose stop` 
+    3. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose stop`
 4. Re-create nginx network
     * `docker network remove nginx-proxy && docker network create nginx-proxy`
 5. Start web apps  
     1. `cd /share/CACHEDEV2_DATA/Apps/nginx-proxy && docker-compose start`
-    2. `cd ../cloud.fieldcraftstudios.com/ && docker-compose start`
-    3. `cd ../media.fieldcraftstudios.com/ && docker-compose start` 
+    2. `cd /share/CACHEDEV2_DATA/Apps/cloud.fieldcraftstudios.com/ && docker-compose start`
+    3. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose start` 
 
 ### Known issues
 
