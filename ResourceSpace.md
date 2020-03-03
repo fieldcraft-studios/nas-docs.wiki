@@ -14,6 +14,10 @@ This is a custom ResourceSpace installation, which means you need to use the com
 
 Use `docker-compose --help` to list the commands available. You _shouldn’t_ need to do much administration, only in emergencies!
 
+## Fieldcraft branding
+
+To brand the ResourceSpace installation, follow [these instructions on Fieldcraft logo repository](https://github.com/fieldcraft-studios/fieldcraft-logo#resourcespace-branding)
+
 ## ResourceSpace links
 
 * [ResourceSpace.com](https://www.resourcespace.com) & their [resources](https://www.resourcespace.com/resources)
