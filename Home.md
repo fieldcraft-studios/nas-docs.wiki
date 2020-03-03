@@ -55,7 +55,7 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 3. Change directory to var/www/app/
 4. Use SVN to download latest stable release
 ```
-svn co http://svn.resourcespace.com/svn/rs/releases/[version]`
+svn co http://svn.resourcespace.com/svn/rs/releases/[version]
 ```
 
 ## History
