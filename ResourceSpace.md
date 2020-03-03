@@ -16,5 +16,5 @@ Use `docker-compose --help` to list the commands available. You _shouldn’t_ ne
 
 ## ResourceSpace links
 
-* [ResourceSpace.com](https://www.resourcespace.com) [resources](https://www.resourcespace.com/resources)
+* [ResourceSpace.com](https://www.resourcespace.com) & their [resources](https://www.resourcespace.com/resources)
 * [Google Groups](https://groups.google.com/forum/#!categories/resourcespace) (the closest they come to a forum)
