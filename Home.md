@@ -48,6 +48,16 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 6. Take OwnCloud out of [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode)<br>
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
 
+### ResourceSpace -- not tested
+
+1. Get the name of the docker container running ResourceSpace with docker ps
+2. Login to the container with docker exec -it <mycontainer> bash
+3. Change directory to var/www/app/
+4. Use SVN to download latest stable release
+```
+svn co http://svn.resourcespace.com/svn/rs/releases/[version]`
+```
+
 ## History
 
 Two branded web apps are custom installed with [Docker](https://www.resourcespace.com) on the [QNAP <abbr title="Network Attached Storage">NAS</abbr>](https://www.qnap.com/en-uk/product/tvs-1282t3) box:
