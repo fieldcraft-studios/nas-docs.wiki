@@ -19,3 +19,5 @@ On setup, the automatically generated config file `nginx-proxy/conf.d/default.co
 
 * line 87 - changed to server `172.29.4.6:80;` (see QNAP Network & Virtual Switch for correct IP address)  
 * line 95 - for `proxy_pass` use container name & port rather than url, ie `http://mediafieldcraftstudioscom_resourcespace_1:80`
+
+**Note:** I’m not convinced of the effectiveness of changing the `proxy_pass` value. Better to try clearing the browser cache once nginx server has been restarted. Jake March 2020
