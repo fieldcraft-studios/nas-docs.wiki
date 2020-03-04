@@ -33,6 +33,8 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 
 ## Upgrading
 
+Upgrading requires modicum of systems knowledge!
+
 ### OwnCloud
 
 1. Put OwnCloud in [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode) by  changing `'maintenance' ⇒ false` to `maintenance' ⇒ true` by running:<br>
@@ -53,7 +55,7 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 1. Put into maintenance mode by setting `$system_down_redirect = true` in  
 `nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php`
 2. Get the name of the docker container running ResourceSpace with docker ps
-3. Login to the container with `docker exec -it \<mycontainer\> bash`
+3. Login to the container with `docker exec -it {container-name-here} bash`
 4. Change directory to `var/www/app/`
 5. Use SVN to download latest stable release
 ```
