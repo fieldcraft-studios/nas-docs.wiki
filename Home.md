@@ -57,7 +57,7 @@ Upgrading requires modicum of systems knowledge!
 2. Get the name of the docker container running ResourceSpace with docker ps
 3. Login to the container with `docker exec -it {container-name-here} bash`
 4. Change directory to `var/www/app/`
-5. Use SVN to download latest stable release
+5. Use SVN to download [latest stable release](https://www.resourcespace.com/versions)
 ```
 svn co http://svn.resourcespace.com/svn/rs/releases/[version]
 ```
