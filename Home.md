@@ -51,7 +51,7 @@ On start, the internal nginx network IP addresses may be changed. If this happen
 ### ResourceSpace — not working yet!
 
 1. Put into maintenance mode by setting `$system_down_redirect = true` in  
-`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php 
+`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php`
 2. Get the name of the docker container running ResourceSpace with docker ps
 3. Login to the container with docker exec -it <mycontainer> bash
 4. Change directory to var/www/app/
