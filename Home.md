@@ -56,7 +56,7 @@ Upgrading requires modicum of systems knowledge!
 2. `nano /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/docker-compose.yml`
 3.  Edit the end of line 4 to get the latest Docker image of ResourceSpace from [/creecros/resourcespace-docker](https://github.com/creecros/resourcespace-docker) eg `image: creecros/resourcespace-docker:v9.2`
 4. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose up -d`
-5. Check configuration as above, restart as necessary.
+5. Check [configuration as above](https://github.com/fieldcraft-studios/nas-docs/wiki#known-issues), restart as necessary.
 
 This is untested at the moment, proceed with caution & optimism.
 
