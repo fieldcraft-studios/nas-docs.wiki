@@ -31,6 +31,8 @@ On start, the internal nginx network IP addresses may be changed. If this happen
     * ResourceSpace **line 86**
 3. Change **ResourceSpace** MySQL database on **line 11** of<br>`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php` 
 
+Currently, nginx does not appear to be writing `default.conf` automatically when a new web app is created, and it will need configuring by hand.
+
 ## Upgrading
 
 Upgrading requires modicum of systems knowledge!
