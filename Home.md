@@ -50,18 +50,15 @@ Upgrading requires modicum of systems knowledge!
 6. Take OwnCloud out of [maintenance mode](https://doc.owncloud.com/server/admin_manual/maintenance/manual_upgrade.html#enable-maintenance-mode)<br>
 `nano /share/CACHEDEV2_DATA/Apps/owncloud/volumes/files/config/config.php`
 
-### ResourceSpace — not working yet!
+### ResourceSpace
 
-1. Put into maintenance mode by setting `$system_down_redirect = true` in  
-`nano /share/CACHEDEV2_DATA/Apps/resourcespace/volumes/include/config.php`
-2. Get the name of the docker container running ResourceSpace with docker ps
-3. Login to the container with `docker exec -it {container-name-here} bash`
-4. Change directory to `var/www/app/`
-5. Use SVN to download [latest stable release](https://www.resourcespace.com/versions)
-```
-svn co http://svn.resourcespace.com/svn/rs/releases/[version]
-```
-6. Set `$system_down_redirect = false` in `config.php`
+1. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose down`
+2. `nano /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/docker-compose.yml`
+3.  Edit the end of line 4 to get the latest Docker image of ResourceSpace from [/creecros/resourcespace-docker](https://github.com/creecros/resourcespace-docker) eg `image: creecros/resourcespace-docker:v9.2`
+4. `cd /share/CACHEDEV2_DATA/Apps/media.fieldcraftstudios.com/ && docker-compose up -d`
+5. Check configuration as above, restart as necessary.
+
+This is untested at the moment, proceed with caution & optimism.
 
 ## History
 
